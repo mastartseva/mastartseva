@@ -1,8 +1,6 @@
 # Mariia Startseva
 
-**Applied mathematics · Quantitative finance**
-
-I’m a master’s student at HSE University studying financial technologies and data analysis. I’m interested in how a hedging strategy should adapt when volatility changes and can only be estimated from market data. That question draws me to stochastic control, reinforcement learning and Bayesian filtering.
+**Applied mathematics**
 
 ### Selected projects
 
@@ -15,7 +13,8 @@ I’m a master’s student at HSE University studying financial technologies and
 ### Education
 
 **HSE University** · MSc, Applied Mathematics and Informatics · 2025–2027  
-Financial Technologies and Data Analysis, Faculty of Computer Science
+Financial Technologies and Data Analysis, Faculty of Computer Science  
+Joint master’s program of HSE University and Sber
 
 **Fudan University** · International Summer Session · 2026  
 AI in Fintech and programming practice
