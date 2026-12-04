@@ -10,6 +10,10 @@
 | [Numerical methods](https://github.com/mastartseva/numerical_methods) | Numerical methods implemented in Python. |
 | [Warhammer RAG Benchmark](https://github.com/mastartseva/NLP_HW3) | A Russian-language QA benchmark for studying how retrieval affects answer accuracy and supporting evidence across 3,561 articles. |
 
+### Work Experience
+
+**Data Analyst** · Sber, Finance Department · December 2024 – June 2025
+
 ### Education
 
 **HSE University** · MSc, Applied Mathematics and Informatics · 2025–2027  
